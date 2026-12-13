@@ -141,7 +141,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   const SizedBox(height: 18),
                   ElevatedButton.icon(
-                    onPressed: () => widget.go(5),
+                    onPressed: () => widget.go(2),
                     icon: const Icon(Icons.camera_alt),
                     label: const Text('SCAN NOW'),
                     style: ElevatedButton.styleFrom(
@@ -203,7 +203,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   _actionButton(
                     'Open food calculator',
                     Icons.restaurant,
-                    () => widget.go(2),
+                    () => widget.go(3),
                   ),
                 ],
               ),
@@ -371,7 +371,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   _actionButton(
                     'View progress',
                     Icons.trending_up,
-                    () => widget.go(4),
+                    () => widget.go(5),
                   ),
                 ],
               ),

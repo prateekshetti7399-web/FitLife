@@ -19,6 +19,19 @@ class LocalStore {
     await prefs.setString('meals', jsonEncode(meals.map((e) => e.toJson()).toList()));
   }
 
+  List<Map<String, dynamic>> loadWorkoutHistory() {
+    final raw = prefs.getString('workout_history');
+    if (raw == null) return [];
+    try {
+      return (jsonDecode(raw) as List)
+          .map((e) => Map<String, dynamic>.from(e as Map)).toList();
+    } catch (_) { return []; }
+  }
+
+  Future<void> saveWorkoutHistory(List<Map<String, dynamic>> entries) async {
+    await prefs.setString('workout_history', jsonEncode(entries));
+  }
+
   double loadWater() => prefs.getDouble('water') ?? 0;
   Future<void> saveWater(double value) => prefs.setDouble('water', value);
   List<double> loadWeights() => (prefs.getStringList('weights') ?? [])
