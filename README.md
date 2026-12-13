@@ -1,21 +1,24 @@
-# FitLife Flutter starter
+# FitLife
+
+Flutter fitness and nutrition tracker.
 
 ## Run
-1. Install Flutter and Android Studio (or use a cloud Flutter IDE).
-2. Create/open this Flutter project.
-3. Run `flutter pub get`.
-4. Run `flutter run`.
+1. Open this folder as a Flutter project.
+2. Run `flutter pub get`.
+3. Run `flutter run`.
 
-## Included
-- Food search and nutrition estimates
-- Add/remove diary entries
-- Daily calorie and macro totals
-- Water tracker
-- Workout checklist
-- Weight log
-- Local persistence using shared_preferences
+## Navigation
+- Home: daily dashboard
+- Workout: beginner workout checklist
+- Food Calculator: food search, servings, nutrition estimate and food diary
+- Nutrition: totals calculated from saved diary entries
+- Progress: weight log
+- Food Scanner: placeholder screen (camera/AI integration not yet connected)
+- Water Tracker: water intake tracker
+- AI Coach: placeholder screen (requires a secure backend and AI service)
 
-## Important limitations
-- Nutrition values are estimates and the included food list is a starter list, not a verified 1,000-food database.
-- Food scanning, AI coaching, and personalized diet generation are UI placeholders. Real AI requires a secure backend and an API key; never put a secret API key in the mobile app.
+## Data and limitations
+- Food diary, water and weight data are stored locally with `shared_preferences`.
+- Food values are estimates from the starter food list, not a verified comprehensive database.
+- The scanner and AI coach are UI placeholders. Real scanning/coaching requires camera permissions and a secure backend.
 - Step and sleep tracking are not connected to phone sensors or health platforms yet.
